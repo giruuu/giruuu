@@ -2,33 +2,27 @@
   <img src="./assets/header.svg" alt="Gian Russell Villegas" width="100%" />
 </p>
 
-Full-Stack Developer focused on building **internal business tools, operational dashboards, KPI trackers, and AI-powered workflow automations**. I use **Claude** and **ChatGPT** alongside Python, TypeScript, PHP/Laravel, C#, and SQL to turn manual team bottlenecks into clean, reliable systems.
-
-### Featured Work
+### Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Enterprise Operational &amp; Tracking Systems</strong> <sup>(Internal)</sup><br/>
-      <sub>C# · Laravel · Vue.js · SQL · REST APIs</sub>
-      <p>End-to-end internal business platforms including automated inventory management, shipment receiving, and transaction tracking engines built for daily operations.</p>
+      <strong>InVTa</strong><br/>
+      <sub>Flutter · Laravel · Firebase</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>InVTa — Event Management Platform</strong> <sup>(Internal · DOST Region V)</sup><br/>
-      <sub>Laravel · Firebase · Flutter · REST APIs</sub>
-      <p>Internal agency platform featuring automated real-time QR check-in, dynamic schedules, and cloud data synchronization to eliminate manual event bottlenecks.</p>
+      <strong>SwisaAGAP</strong><br/>
+      <sub>Flutter · Riverpod · Laravel · MySQL</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>AI Workflow &amp; Content Automation Pipeline</strong> <sup>(Private)</sup><br/>
-      <sub>Python · LLM Workflows · Automation</sub>
-      <p>Closed-loop Python automation pipeline orchestrating AI-driven content generation, data organization, and scheduled end-to-end processing.</p>
+      <strong>BeamDesk</strong><br/>
+      <sub>Go · WebRTC · TypeScript</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>SwisaAGAP — Management Platform</strong> <sup>(Full-Stack)</sup><br/>
-      <sub>Flutter · Laravel · MySQL · REST APIs</sub>
-      <p>Full-stack management platform tracking beneficiary profiles, program distributions, and automated QR-based attendance logging.</p>
+      <strong>Roblox YT Automator</strong><br/>
+      <sub>Python · Automation</sub>
     </td>
   </tr>
 </table>
