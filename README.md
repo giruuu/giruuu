@@ -21,8 +21,8 @@
       <sub>Go · WebRTC · TypeScript</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Roblox YT Automator</strong><br/>
-      <sub>Python · Automation</sub>
+      <strong>WMS Receiving Scanner</strong><br/>
+      <sub>Flutter · Dart</sub>
     </td>
   </tr>
 </table>
