@@ -26,9 +26,9 @@ Full-Stack Developer focused on building **internal business tools, operational 
       <p>Closed-loop Python automation pipeline orchestrating AI-driven content generation, data organization, and scheduled end-to-end processing.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/giruuu/AlarMed">AlarMed</a></strong><br/>
-      <sub>Python</sub>
-      <p>Automated reminder and schedule tracking tool built to keep daily recurring tasks and notifications simple and reliable.</p>
+      <strong>SwisaAGAP — Management Platform</strong> <sup>(Full-Stack)</sup><br/>
+      <sub>Flutter · Laravel · MySQL · REST APIs</sub>
+      <p>Full-stack management platform tracking beneficiary profiles, program distributions, and automated QR-based attendance logging.</p>
     </td>
   </tr>
 </table>
