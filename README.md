@@ -67,7 +67,4 @@
   <a href="https://www.linkedin.com/in/gian-russell-villegas-936602412">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="mailto:villegasgianrussell@gmail.com">
-    <img src="https://img.shields.io/badge/villegasgianrussell%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail" />
-  </a>
 </p>
